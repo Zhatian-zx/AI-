@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>第一展厅 | 云雾与梦境</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="aurora aurora-1"></div><div class="aurora aurora-2"></div><div class="grain"></div><div class="wall-layer"></div><div class="light-sweep"></div>
+    <main class="shell">
+      <header class="topbar card">
+        <div class="brand"><strong>Hall 01</strong><span>云雾与梦境</span></div>
+        <nav class="nav"><a class="nav-link" href="index.html">总览</a><a class="nav-link active" href="hall-1.html">第一展厅</a><a class="nav-link" href="hall-2.html">第二展厅</a><a class="nav-link" href="hall-3.html">第三展厅</a><a class="nav-link" href="hall-4.html">第四展厅</a></nav>
+      </header>
+
+      <section class="hero card" data-animate>
+        <div>
+          <p class="eyebrow">Dream / Mist / Light</p>
+          <h1>云雾与梦境</h1>
+          <p class="lead">捕捉光线在材质表面游走的瞬间，让作品像在薄雾里慢慢显形，保持柔软、安静和悬浮感。</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#gallery">浏览作品</a><a class="btn btn-secondary" href="index.html">返回总览</a></div>
+          <div class="stats"><div><strong>06</strong><span>柔光作品</span></div><div><strong>03</strong><span>梦境展墙</span></div><div><strong>01</strong><span>主视觉序列</span></div></div>
+        </div>
+        <div class="hero-visual">
+          <div class="floating-frame frame-large"><img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=1400&q=80" alt="云雾艺术" /></div>
+          <div class="floating-frame frame-small"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=900&q=80" alt="海雾与远景" /></div>
+          <div class="glass-pill">Soft Atmosphere</div>
+        </div>
+      </section>
+
+      <section class="section card" data-animate>
+        <div class="section-head"><div class="section-intro"><span class="note">Curatorial Note</span><h2>展览说明</h2><p>这一厅的作品像被晨雾包裹，边界被轻轻擦去，只留下色彩和光的呼吸。</p></div><div class="metadata">建议使用低饱和、半透明、长曝光类作品。</div></div>
+        <div class="museum-grid">
+          <article class="art-card tall" data-artwork data-image="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=1600&q=80" data-alt="星云与光雾" data-title="星云漫游" data-meta="数字绘画 · 2026" data-description="以柔和色带和深层光晕构成一段缓慢漂浮的视觉旅程。">
+            <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=1200&q=80" alt="星云与光雾" /><div class="art-label"><h3>星云漫游</h3><p>数字绘画 · 2026</p></div>
+          </article>
+          <article class="art-card wide" data-artwork data-image="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80" data-alt="山海云海" data-title="海雾边界" data-meta="摄影 · 2026" data-description="在海雾和天光之间，边界被稀释成一种近乎透明的距离感。">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="山海云海" /><div class="art-label"><h3>海雾边界</h3><p>摄影 · 2026</p></div>
+          </article>
+          <article class="art-card square" data-artwork data-image="https://images.unsplash.com/photo-1515405295579-ba7b45403062?auto=format&fit=crop&w=1600&q=80" data-alt="抽象色雾" data-title="漂浮的色层" data-meta="混合媒介 · 2026" data-description="将色块与雾气叠合，形成介于记忆与现实之间的漂移感。">
+            <img src="https://images.unsplash.com/photo-1515405295579-ba7b45403062?auto=format&fit=crop&w=1200&q=80" alt="抽象色雾" /><div class="art-label"><h3>漂浮的色层</h3><p>混合媒介 · 2026</p></div>
+          </article>
+          <article class="quote-panel span-6">
+            <p>“让作品像清晨的雾，在尚未命名之前被观看。”</p><small>— 第一展厅策展语</small>
+          </article>
+          <article class="hall-card span-6"><span class="hall-tag">展签语言</span><div><h3>观看方法</h3><p class="hall-blurb">慢一点，像站在雾里，等色彩自己说话。</p></div></article>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+    <div class="modal" data-modal><div class="modal-card"><div class="modal-media"><img data-modal-image alt="" style="width:100%;height:100%;object-fit:cover;display:block;" /></div><div class="modal-body"><button class="modal-close" data-modal-close>×</button><span class="hall-tag" data-modal-meta></span><h2 data-modal-title></h2><p class="lead" data-modal-text></p></div></div></div>
+  </body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>云端画展 | 展厅导航</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="grain"></div>
+    <div class="wall-layer"></div>
+    <div class="light-sweep"></div>
+
+    <main class="shell">
+      <header class="topbar card fade-in" data-animate>
+        <div class="brand">
+          <strong>Cloud Gallery</strong>
+          <span>四个独立策展空间，统一在一套克制的展馆语言中</span>
+        </div>
+        <nav class="nav">
+          <a class="nav-link active" href="index.html">总览</a>
+          <a class="nav-link" href="hall-1.html">第一展厅</a>
+          <a class="nav-link" href="hall-2.html">第二展厅</a>
+          <a class="nav-link" href="hall-3.html">第三展厅</a>
+          <a class="nav-link" href="hall-4.html">第四展厅</a>
+        </nav>
+      </header>
+
+      <section class="hero card fade-in delay-1" data-animate>
+        <div>
+          <p class="eyebrow">2026 · Exhibition Atlas</p>
+          <h1>云端画展</h1>
+          <p class="lead">
+            这不是一个普通相册，而是一组可穿行的策展空间。每一层主题、光线和构图，都在引导观众进入不同的观看节奏。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="hall-1.html">进入第一展厅</a>
+            <a class="btn btn-secondary" href="hall-4.html">前往第四展厅</a>
+          </div>
+          <div class="stats">
+            <div><strong>4</strong><span>独立展厅</span></div>
+            <div><strong>24</strong><span>展签作品</span></div>
+            <div><strong>∞</strong><span>沉浸式观看</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="floating-frame frame-large">
+            <img src="https://images.unsplash.com/photo-1515405295579-ba7b45403062?auto=format&fit=crop&w=1200&q=80" alt="抽象艺术作品" />
+          </div>
+          <div class="floating-frame frame-small">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="建筑与光影" />
+          </div>
+          <div class="glass-pill">Choose a Hall</div>
+        </div>
+      </section>
+
+      <section class="section card fade-in delay-2" data-animate>
+        <div class="section-head">
+          <div class="section-intro">
+            <span class="note">Curatorial Frame</span>
+            <h2>四个展厅，四种观看情绪</h2>
+            <p>从梦境、秩序、夜色到留白，观众在每个展厅中都能感受到完全不同的空间温度。</p>
+          </div>
+          <div class="metadata">点击展厅封面进入对应网页，每个页面都是独立策展空间。</div>
+        </div>
+
+        <div class="entry-grid">
+          <article class="hall-card entry">
+            <div>
+              <span class="hall-tag">Hall 01</span>
+              <h3>云雾与梦境</h3>
+              <p class="hall-blurb">柔光、薄雾与漂浮构图，让作品像从空气里慢慢浮现。</p>
+            </div>
+            <a href="hall-1.html">进入展厅 →</a>
+          </article>
+
+          <article class="hall-card entry">
+            <div>
+              <span class="hall-tag">Hall 02</span>
+              <h3>建筑与秩序</h3>
+              <p class="hall-blurb">强调几何、边界与结构，像在冷静而精确的展墙中观看。</p>
+            </div>
+            <a href="hall-2.html">进入展厅 →</a>
+          </article>
+
+          <article class="hall-card entry">
+            <div>
+              <span class="hall-tag">Hall 03</span>
+              <h3>夜色与情绪</h3>
+              <p class="hall-blurb">更深的色阶、更强的明暗对比，突出孤独、流动与情绪的张力。</p>
+            </div>
+            <a href="hall-3.html">进入展厅 →</a>
+          </article>
+
+          <article class="hall-card entry">
+            <div>
+              <span class="hall-tag">Hall 04</span>
+              <h3>留白与呼吸</h3>
+              <p class="hall-blurb">大量空白与轻色调，让观看回到安静、缓慢和呼吸本身。</p>
+            </div>
+            <a href="hall-4.html">进入展厅 →</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
